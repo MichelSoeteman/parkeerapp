@@ -1,0 +1,29 @@
+[
+  {
+    "id": "west-001",
+    "name": "Westerdok Garage",
+    "area": "Amsterdam West",
+    "type": "garage",
+    "totalSpaces": 350,
+    "availableSpaces": 128,
+    "lastUpdated": "2024-06-01T09:10:00Z"
+  },
+  {
+    "id": "west-002",
+    "name": "De Hallen Parking",
+    "area": "Amsterdam West",
+    "type": "garage",
+    "totalSpaces": 260,
+    "availableSpaces": 74,
+    "lastUpdated": "2024-06-01T09:10:00Z"
+  },
+  {
+    "id": "west-003",
+    "name": "Kinkerstraat Zone",
+    "area": "Amsterdam West",
+    "type": "paid street parking",
+    "totalSpaces": 120,
+    "availableSpaces": 38,
+    "lastUpdated": "2024-06-01T09:10:00Z"
+  }
+]
